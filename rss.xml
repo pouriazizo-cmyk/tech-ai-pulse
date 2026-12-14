@@ -3279,5 +3279,13 @@
       <description>تحلیل فنی و جامع ROS 2 in Modern Robotics در زمینه معماری بلادرنگ برای ارتباط سنسورها و محرک‌های پیشرفته به همراه بررسی بنچمارک‌ها، چالش‌های پیاده‌سازی و توصیه‌های مهندسی برای متخصصان.</description>
       <author>پروانه خسروی</author>
     </item>
+    <item>
+      <title>تحلیل فنی و عمیق: Tactile Sensor Integration؛ حس لامسه بیونیک برای گرفتن اشیای شکننده توسط ربات</title>
+      <link>https://pouriazizo-cmyk.github.io/tech-ai-pulse/posts/robotics-embodied-ai-tactile-sensing-high-dexterity-grippers-1-drip-1361.html</link>
+      <guid isPermaLink="true">https://pouriazizo-cmyk.github.io/tech-ai-pulse/posts/robotics-embodied-ai-tactile-sensing-high-dexterity-grippers-1-drip-1361.html</guid>
+      <pubDate>Mon, 14 Dec 2026 17:46:14 GMT</pubDate>
+      <description>تحلیل فنی و جامع Tactile Sensor Integration در زمینه حس لامسه بیونیک برای گرفتن اشیای شکننده توسط ربات به همراه بررسی بنچمارک‌ها، چالش‌های پیاده‌سازی و توصیه‌های مهندسی برای متخصصان.</description>
+      <author>امیرحسین پارسا</author>
+    </item>
   </channel>
 </rss>
