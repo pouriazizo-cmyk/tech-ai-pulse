@@ -3439,5 +3439,13 @@
       <description>تحلیل فنی و جامع Sim-to-Real Reinforcement Learning در زمینه انتقال مهارت‌های حرکتی از محیط شبیه‌ساز به دنیای واقعی به همراه بررسی بنچمارک‌ها، چالش‌های پیاده‌سازی و توصیه‌های مهندسی برای متخصصان.</description>
       <author>پروانه خسروی</author>
     </item>
+    <item>
+      <title>تحلیل فنی و عمیق: Autonomous Drone Swarms؛ مسیریابی جمعی پهپادها در غیاب سیگنال موقعیت‌یاب ماهواره‌ای</title>
+      <link>https://pouriazizo-cmyk.github.io/tech-ai-pulse/posts/robotics-embodied-ai-autonomous-drone-swarm-navigation-algorithms-1-drip-1381.html</link>
+      <guid isPermaLink="true">https://pouriazizo-cmyk.github.io/tech-ai-pulse/posts/robotics-embodied-ai-autonomous-drone-swarm-navigation-algorithms-1-drip-1381.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:53:38 GMT</pubDate>
+      <description>تحلیل فنی و جامع Autonomous Drone Swarms در زمینه مسیریابی جمعی پهپادها در غیاب سیگنال موقعیت‌یاب ماهواره‌ای به همراه بررسی بنچمارک‌ها، چالش‌های پیاده‌سازی و توصیه‌های مهندسی برای متخصصان.</description>
+      <author>امیرحسین پارسا</author>
+    </item>
   </channel>
 </rss>
