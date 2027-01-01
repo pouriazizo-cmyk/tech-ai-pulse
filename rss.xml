@@ -3839,5 +3839,13 @@
       <description>تحلیل فنی و جامع Model Inversion &amp; Weight Poisoning در زمینه محافظت از مجموعه‌های آموزشی در برابر مسموم‌سازی داده‌ها به همراه بررسی بنچمارک‌ها، چالش‌های پیاده‌سازی و توصیه‌های مهندسی برای متخصصان.</description>
       <author>پروانه خسروی</author>
     </item>
+    <item>
+      <title>تحلیل فنی و عمیق: Zero-Knowledge Machine Learning (zkML)؛ اثبات درستی اجرای مدل بدون افشای وزن‌ها یا داده‌های کاربر</title>
+      <link>https://pouriazizo-cmyk.github.io/tech-ai-pulse/posts/cybersecurity-ai-defense-zero-knowledge-machine-learning-verification-1-drip-1431.html</link>
+      <guid isPermaLink="true">https://pouriazizo-cmyk.github.io/tech-ai-pulse/posts/cybersecurity-ai-defense-zero-knowledge-machine-learning-verification-1-drip-1431.html</guid>
+      <pubDate>Fri, 01 Jan 2027 06:43:13 GMT</pubDate>
+      <description>تحلیل فنی و جامع Zero-Knowledge Machine Learning (zkML) در زمینه اثبات درستی اجرای مدل بدون افشای وزن‌ها یا داده‌های کاربر به همراه بررسی بنچمارک‌ها، چالش‌های پیاده‌سازی و توصیه‌های مهندسی برای متخصصان.</description>
+      <author>امیرحسین پارسا</author>
+    </item>
   </channel>
 </rss>
